@@ -1,0 +1,41 @@
+# Terraform working directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Terraform plan files
+*.tfplan
+tfplan
+plan.out
+
+# Backend configuration
+*.tfbackend
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Credentials and secrets
+.env
+.env.*
+.aws/
+*.pem
+*.key
+credentials
+
+# Operating system files
+.DS_Store
+Thumbs.db

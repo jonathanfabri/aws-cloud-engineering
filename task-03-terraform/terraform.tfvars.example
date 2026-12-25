@@ -1,0 +1,55 @@
+# ==================================================
+# Configuracion general
+# ==================================================
+
+aws_region   = "us-east-1"
+project_name = "deuna"
+environment  = "dev"
+
+# ==================================================
+# AWS KMS
+# ==================================================
+
+key_admin_arn = "arn:aws:iam::123456789012:role/KMSAdminRole"
+
+key_user_arns = [
+  "arn:aws:iam::123456789012:role/CloudApplicationRole"
+]
+
+# ==================================================
+# Amazon S3
+# ==================================================
+
+bucket_name = "deuna-dev-financial-data-example"
+
+noncurrent_version_retention_days = 365
+
+# ==================================================
+# Network
+# ==================================================
+
+vpc_cidr = "10.100.0.0/16"
+
+private_subnet_cidrs = [
+  "10.100.1.0/24",
+  "10.100.2.0/24"
+]
+
+# ==================================================
+# Amazon Aurora PostgreSQL
+# ==================================================
+
+database_name           = "financialdb"
+master_username         = "pgadmin"
+instance_class          = "db.r6g.large"
+instance_count          = 2
+backup_retention_period = 7
+deletion_protection     = true
+
+# ==================================================
+# AWS Secrets Manager
+# ==================================================
+
+allowed_principal_arns = [
+  "arn:aws:iam::123456789012:role/CloudApplicationRole"
+]
