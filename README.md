@@ -17,7 +17,6 @@ Las soluciones propuestas consideran cuatro pilares:
 
 Jonathan Guamán
 Ingeniero en Telecomunicaciones
-Estudiante de Maestría en Ciberseguridad
 
 ## 3. Contenido del repositorio
 
