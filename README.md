@@ -1,93 +1,144 @@
-AWS Cloud Engineering 
+# AWS Cloud Engineering — Caso práctico Fintech
 
+## 1. Introducción
 
+Este repositorio contiene la solución al caso práctico
+para la posición Senior Ingeniero Cloud
+(AWS, Terraform & Kubernetes) — Sector Fintech.
 
-1\. Descripción del proyecto
+Las soluciones propuestas consideran cuatro pilares:
 
+- Seguridad.
+- Optimización de costos.
+- Excelencia operativa.
+- Observabilidad.
 
+## 2. Autor
 
-Este repositorio presenta la solución propuesta para el desafío técnico de Ingeniería Cloud en el sector FinTech, enfocado en infraestructura AWS, observabilidad, análisis de costos, infraestructura como código (IaC), seguridad y gestión de incidentes en producción.
+Jonathan Guamán
+Ingeniero en Telecomunicaciones
+Estudiante de Maestría en Ciberseguridad
 
+## 3. Contenido del repositorio
 
+| Tarea | Descripción | Documentación |
+|---|---|---|
+| 01 | Monitoreo de escalamiento de microservicios ECS | [Ver solución](./task-01-ecs-monitoring/) |
+| 02 | Costeo por tipo de transacción | [Ver solución](./task-02-transaction-costing/) |
+| 03 | Infraestructura como código mediante Terraform | [Ver solución](./task-03-terraform/) |
+| 04 | Gestión de incidentes en producción | [Ver solución](./task-04-incident-response/) |
 
-2\. Estructura del repositorio
+## 4. Resumen de las soluciones
 
+### Tarea 01 — Monitoreo de microservicios ECS
 
+Diseño de una solución automatizada para detectar
+microservicios que alcanzan su capacidad máxima de
+escalamiento, generar alertas y facilitar el diagnóstico
+operativo.
 
-&#x20; Tarea         Descripción 
+### Tarea 02 — Costeo transaccional
 
+Diseño de una arquitectura para estimar y distribuir
+los costos de infraestructura asociados a transacciones
+monetarias y no monetarias mediante telemetría,
+datos de facturación y procesamiento analítico.
 
-Tarea 01       Monitoreo del escalamiento y capacidad máxima de microservicios en Amazon ECS. 
+### Tarea 03 — Infraestructura como código
 
-Tarea 02       Análisis y asignación de costos por tipo de transacción monetaria y no monetaria. 
-Tarea 03       Aprovisionamiento de infraestructura AWS mediante Terraform. 
+Desarrollo de una solución modular mediante Terraform
+para aprovisionar los siguientes recursos:
 
-Tarea 04       Gestión y resolución de incidentes en ambientes de producción. 
+- AWS KMS.
+- Amazon S3.
+- Amazon VPC.
+- Amazon Aurora PostgreSQL.
+- AWS Secrets Manager.
 
+Se considera gestión remota del estado, cifrado,
+aislamiento de red y controles de acceso.
 
+### Tarea 04 — Gestión de incidentes
 
-3\. Tecnologías y herramientas
+Diseño de una estrategia de respuesta ante un incidente
+de producción que afecta al microservicio
+payments-processor en Amazon ECS.
 
+La propuesta contempla diagnóstico, mitigación,
+comunicación, recuperación, cierre y postmortem.
 
+## 5. Tecnologías consideradas
 
-\- Amazon ECS
+- Amazon ECS.
+- AWS Application Auto Scaling.
+- Amazon CloudWatch.
+- Amazon EventBridge.
+- AWS Lambda.
+- Amazon Data Firehose.
+- AWS Glue.
+- Amazon Athena.
+- Amazon QuickSight.
+- Amazon S3.
+- Amazon Aurora PostgreSQL.
+- AWS KMS.
+- AWS Secrets Manager.
+- Terraform.
+- OpenTelemetry.
+- Git y GitHub.
 
-\- Amazon CloudWatch
+## 6. Principios de diseño
 
-\- Amazon EventBridge
+- Principio de mínimo privilegio.
+- Cifrado de información en reposo.
+- Alta disponibilidad.
+- Infraestructura como código.
+- Modularización y reutilización.
+- Observabilidad y trazabilidad.
+- Optimización de costos.
+- Resiliencia operativa.
+- Integridad de transacciones financieras.
 
-\- AWS Lambda
+## 7. Validaciones realizadas
 
-\- AWS KMS
+Para la infraestructura Terraform se ejecutaron:
 
-\- Amazon S3
+- terraform fmt -recursive
+- terraform init
+- terraform validate
 
-\- Amazon Aurora PostgreSQL
+Resultado de la validación:
 
-\- AWS Secrets Manager
+```text
+Success! The configuration is valid.
+```
 
-\- Terraform
+También se realizó una revisión preliminar de posibles
+credenciales y se configuró un archivo .gitignore para
+evitar la publicación de archivos sensibles.
 
-\- Python
+## 8. Alcance y limitaciones
 
-\- Git y GitHub
+Las soluciones corresponden a un ejercicio técnico
+de diseño de arquitectura, infraestructura como código
+y gestión operativa.
 
+No se realizó un despliegue efectivo de recursos en AWS.
 
+Las arquitecturas propuestas deberán someterse a pruebas
+funcionales, de rendimiento y seguridad antes de su
+implementación en producción.
 
-4\. Principios de diseño
+Las herramientas TFLint, Checkov y Gitleaks se consideran
+parte del proceso recomendado de validación, pero no
+fueron ejecutadas durante el ejercicio.
 
+## 9. Conclusión
 
+Las soluciones presentadas buscan proporcionar una
+base técnica para operar infraestructura cloud en
+entornos financieros, priorizando la seguridad,
+la disponibilidad, la eficiencia de costos y la
+continuidad de los servicios.
 
-Las soluciones propuestas consideran los siguientes principios:
-
-
-
-\- Seguridad desde el diseño.
-
-\- Principio de mínimo privilegio.
-
-\- Infraestructura como código (IaC).
-
-\- Alta disponibilidad y resiliencia.
-
-\- Observabilidad y monitoreo.
-
-\- Optimización de costos.
-
-\- Excelencia operativa.
-
-
-
-5\. Seguridad del repositorio
-
-
-
-El repositorio no debe contener credenciales, claves de acceso, contraseñas, información sensible de clientes ni archivos de estado de Terraform.
-
-
-6. Autor
-
-
-
-Ing. Jonathan Guamán.
-
+Cada tarea incluye su respectiva documentación técnica
+y diagramas de referencia.
